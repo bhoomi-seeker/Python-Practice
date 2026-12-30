@@ -39,12 +39,36 @@
 # timestamp = time.strftime("%H:%M:%S")
 # print(timestamp)
 
-n = int(input("Enter a number: "))
-for i in range(n, 20, 5):
-    print(i)
+# n = int(input("Enter a number: "))
+# for i in range(n, 20, 5):  #3range
+#     print(i)
     
 # color = ["red", "blue", "green"]
 # for colors in color:
 #     print(colors)
 #     for i in colors:
 #         print(i)
+        
+# a=int(input("enter a no:"))
+# while(a>30):
+#     print(a)
+#     print(input("enter another no:"))
+# else:
+#     print("this is else")
+    
+# i = int(input("enter a number"))
+# while(i<=40):
+#     print(i)
+#     i = i+1
+    
+# for i in range(15):
+#     if(i==10):
+#         break
+#     print("5 X", i+1, "=", 5*(i+1))
+# print("loop ke bahar ja")
+
+for i in range(15):
+    if(i==10):
+        print("skip the iteration")
+        continue
+    print("5 X", i, "=", 5*(i))
