@@ -67,3 +67,14 @@ list = [23, 45,1, 22, 90]
 list.sort(reverse=True)  #=>for descending order
 # print(list.reverse())
 print(list)
+
+#sets --> unordered ingore same data
+s={"bhoomi", 2, 4, 2, "Ankita"}
+print(s)
+c1={"bhoomi", "shikha", "ankita", "namiya"}
+c2={"bhoomi", "shikha", "palak", "ayushi"}
+print(c1.union(c2))
+print(c1.intersection(c2))
+print(c1.symmetric_difference(c2))
+print(c1.difference(c2))
+print(c1.clear())
