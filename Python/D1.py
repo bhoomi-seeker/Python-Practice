@@ -37,17 +37,33 @@
 # b = int(input("enter you bill amount"))
 # paybill(a, b)
 
-#Functions types
-def avg(a=4, b=6):
-    print("the avg of numbers: ", (a+b)/2)
-avg() #default fun
-avg(6,9) #required fun
-avg(5)  #required fun
+# #Functions types
+# def avg(a=4, b=6):
+#     print("the avg of numbers: ", (a+b)/2)
+# avg() #default fun
+# avg(6,9) #required fun
+# avg(5)  #required fun
 
-def avg1(*numbers):
-    sum=0
-    for i in numbers:
-        sum = sum+i
-    print("the avg: ", sum / len(numbers))
-avg1(4,6)
-avg1(2,3,4)
+# def avg1(*numbers):  #keyword fun
+#     sum=0
+#     for i in numbers:
+#         sum = sum+i
+#     print("the avg: ", sum / len(numbers))
+# avg1(4,6)
+# avg1(2,3,4)
+ 
+# #Lists  --> can have diff data types
+# l = ["bhoomi", 45, 51, "pass"]
+# print(l)
+# print(l[-3])
+# print(l[len(l)-3])  #==> 4-3=1 i.e 45
+# print(type(l))
+# if("bhoomi" in l):
+#     print("yes")
+# else:
+#     print("no")
+    
+list = [23, 45,1, 22, 90]
+list.sort(reverse=True)  #=>for descending order
+# print(list.reverse())
+print(list)
